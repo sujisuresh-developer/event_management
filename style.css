@@ -1,0 +1,401 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+#home {
+  background-image: url(https://img.freepik.com/free-photo/beautiful-photozone-with-big-wreath-decorated-with-greenery-roses-centerpiece-candles-sides-garland-hanged-trees_8353-11019.jpg);
+  width: 100%;
+  height: 700px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+h1 {
+  color: white;
+  font-size: 40px;
+  transform: translateY(150px);
+  margin-left: 20px;
+}
+
+#download {
+  text-decoration: none;
+  margin-left: 65px;
+  color: white;
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 10px;
+  background-image: linear-gradient(to top right, rgb(254, 253, 253), rgb(53, 53, 210));
+}
+
+#first {
+  margin-left: 30px;
+  font-size: 20px;
+  margin-top: 600px;
+}
+
+#headings, #head {
+  color: white;
+  margin-bottom: 200px;
+  margin-top: 100px;
+  margin-left: 50px;
+}
+
+/* ===== Navbar Fixes ===== */
+header {
+  padding: 1.3rem 0;
+  width: 100%;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+  margin-right: 60px;
+  margin-left: auto;
+}
+
+.navbar a,
+.dropdown > a {
+  font-size: 1rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 15px;
+  display: inline-block;
+}
+
+.navbar a:hover,
+.dropdown > a:hover {
+  background-color: #444;
+  border-radius: 5px;
+}
+
+/* ===== Dropdown ===== */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 180px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 999;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.dropdown-content a {
+  color: #333;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #f0f0f0;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* ===== Avatars and Rating ===== */
+.avatars {
+  display: flex;
+  margin-left: 200px;
+  margin-top: -30px;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 3px solid white;
+  overflow: hidden;
+  margin-right: -10px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  top: -5px; /* Lift avatars slightly */
+}
+
+.avatar:hover {
+  transform: scale(1.15);
+  z-index: 1;
+}
+
+.rating-text {
+  margin-left: 50px;
+  color: white;
+  margin-bottom: -55px;
+}
+
+.stars {
+  color: gold;
+  font-size: 20px;
+  margin-bottom: 5px;
+  margin-left: 320px;
+  margin-top: -60px;
+}
+
+.score {
+  font-size: 16px;
+  margin-left: 320px;
+  font-weight: 600;
+}
+.reviews{
+  display: flex;
+  justify-content:center;
+  justify-content: space-around;
+  list-style: none;
+  
+
+}
+.reviews > li{
+  font-weight: 800;
+  font-size: 50px;
+}
+.review-text{
+  display: flex;
+  justify-content:center;
+  justify-content: space-around;
+  list-style: none;
+  padding: 1.5rem 0;
+  margin-left: -20px;
+  font-size: 25px;
+
+}
+ #satisfy{
+  margin-left:35px;
+}
+#video1{
+  margin-left: 60px;
+}
+#video1 iframe{
+border-radius: 12px;
+}
+.symbol{
+  background-color: bisque;
+  width: 100%;
+  margin:0;
+  margin-top: 50px;
+}
+.image{
+  display: flex;
+  justify-content: center;
+  background-color: bisque;
+}
+#img1{
+   margin-top: -90px;
+
+}
+.symbol>span{
+  display: flex;
+  justify-content: center;
+  margin-top: -90px;
+  font-size: x-large;
+  font-weight: 600;
+}
+#para p{
+  display: flex;
+  justify-content: center;
+  text-align: justify;
+  margin-left: 30px;
+  font-size: 20px;
+  
+}
+.symbol>h3{
+  display: flex;
+  justify-content: center;
+  color: rgb(5, 5, 5);
+  
+}
+.videos{
+  margin-left: 90px;
+}
+.iconss{
+  font-size: 1.5rem;
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  display: none;
+  position: absolute;
+  right: 5%;
+}
+#check {
+  display: none;
+}/* Default icon hidden */
+.iconss {
+  display: none;
+}
+
+/* Checkbox hidden */
+#check {
+  display: none;
+}
+
+/* Media Query: 600px–768px */
+/* @media (min-width: 600px) and (max-width: 768px) {
+
+  /* Show hamburger icon */
+  /*.iconss {
+    display: block;
+    position: absolute;
+    top: 25px;
+    right: 30px;
+    font-size: 2rem;
+    color: white;
+    z-index: 1001;
+    cursor: pointer;
+  }
+
+  /* Navbar becomes hidden by default 
+  .navbar {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 50px;
+    right: 0;
+    background-color: white;
+    width: 20%;
+    padding: 0;
+    border-radius: 0 0 8px 8px;
+    z-index: 1000;
+  }
+
+  /* Navbar links style *
+  .navbar a {
+    color: black;
+    padding: 10px;
+    display: block;
+    text-align: left;
+    text-decoration: none;
+  }
+
+  /* Show navbar when checkbox checked 
+  #check:checked ~ .navbar {
+    display: flex;
+  }
+
+  /* Menu icon logic 
+  #menu {
+    display: inline;
+  }
+
+  #cancel {
+    display: none;
+  }
+
+  #check:checked ~ .iconss #menu {
+    display: none;
+  }
+
+  #check:checked ~ .iconss #cancel {
+    display: inline;
+  }
+
+  /* Optional dropdown fixes 
+  .dropdown-content {
+    position: static;
+    box-shadow: none;
+    background-color: #333;
+  }
+
+  .dropdown-content a {
+    color: rgb(137, 114, 114);
+    padding: 10px 15px;
+  }
+
+  .dropdown:hover .dropdown-content {
+    display: block;
+    color: black;
+  }
+  #video1 > #onevideo{
+height: 300px;
+width: 500px;
+ }
+ .reviews{
+  margin-left: 10px;
+  display: flex;
+  justify-content: space-evenly;
+ }
+ #one{
+  margin-left: 5px;
+  font-size: 30px;
+ }
+ #two{
+  font-size: 20px;
+ }
+ .review-text{
+  display: flex;
+  justify-content: space-evenly;
+  margin-left: 5px;
+ }
+
+} */
+
+  /* 📱 Tablet view (600–768px) */
+    @media (min-width:600px) and (max-width:768px) {
+      h1 {
+        font-size: 28px;
+      }
+      #download {
+        font-size: 14px;
+        padding: 8px 15px;
+      }
+      #onevideo {
+        width: 100%;
+        height: 300px;
+      }
+    }
+
+    /* 📱 Mobile view (<599px) */
+    @media (max-width:599px) {
+      h1 {
+        font-size: 24px;
+        margin: 20px 10px;
+        text-align: center;
+      }
+      #first {
+        font-size: 14px;
+      }
+      #download {
+        font-size: 14px;
+        padding: 8px 15px;
+        margin: 15px auto;
+        display: block;
+      }
+      .avatars {
+        justify-content: center;
+      }
+      .avatar {
+        width: 40px;
+        height: 40px;
+      }
+      .reviews, .review-text {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+      #onevideo {
+        width: 100%;
+        height: 200px;
+      }
+      #img1 {
+        width: 120px;
+      }
+      #para {
+        font-size: 16px;
+        padding: 0 15px;
+        text-align: justify;
+      }
+    }
+
+
+
+    

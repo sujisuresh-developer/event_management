@@ -1,0 +1,119 @@
+*{
+    background-color: rgb(252, 249, 249);
+    color: rgb(14, 14, 14);
+}
+h1{
+    color: rgb(10, 10, 10);
+    margin-left: 350px;
+}
+ul{
+    display: flex;
+    justify-content: center;
+    
+}
+#list{
+    margin-left: 15px;
+    list-style: none;
+    
+
+}
+.link{
+    text-decoration: none;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #fdfcfc;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #030000;
+}
+
+.contact-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: hwb(0 99% 1%);
+  border-radius: 10px;
+}
+
+.contact-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.email-box,
+.social-box {
+  background-color:hwb(0 99% 1%);
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;
+  min-width: 280px;
+  margin: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.email-box i,
+.social-box i {
+  font-size: 24px;
+  margin-right: 15px;
+  color: #00bfff;
+}
+
+.email-box h3,
+.social-box h3 {
+  margin: 0;
+  color: #00bfff;
+}
+
+.email-box a {
+  color: #00bfff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.social-icons i {
+  margin: 0 8px;
+  font-size: 20px;
+  cursor: pointer;
+  color: #080808;
+  transition: color 0.3s ease;
+}
+
+.social-icons i:hover {
+  color: #00bfff;
+}
+
+.contact-form {
+  background-color: #fcfbfb;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  background: #d8d5d5;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #00bfff;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: #009acd;
+}
