@@ -1,102 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>event management</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Management</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    .avatar {
+      width: 70px;
+      height: 70px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      margin-left: -15px;
+    }
+
+    #heading h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+    }
+
+    #download {
+      display: inline-block;
+      background: #ff4757;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 30px;
+      margin-top: 15px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    #onevideo {
+      width: 100%;
+      height: 450px;
+      border-radius: 10px;
+    }
+
+    #img1 {
+      width: 150px;
+    }
+
+    .stars {
+      color: gold;
+      font-size: 22px;
+    }
+  </style>
 
 </head>
-<body>
 
-<section id="home">
-    <header class="header">
-  <input type="checkbox" id="check">
-  <label for="check" class="iconss">
-    <i id="menu" class="fa-solid fa-bars"></i>
-    <i id="cancel" class="fa-solid fa-xmark"></i>
-  </label>
+<body class="bg-light">
 
-  <nav class="navbar">
-    <a href="#">Home</a>
-    <a href="#">About</a>
-    <div class="dropdown">
-      <a href="#">Services</a>
-      <div class="dropdown-content">
-        <a href="#">Weddings</a>
-        <a href="#">Corporate Events</a>
-        <a href="#">Birthday Parties</a>
-        <a href="#">Stage Shows</a>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Melodia Events</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-3">
+
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+
+          <!-- Services dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Services</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Weddings</a></li>
+              <li><a class="dropdown-item" href="#">Corporate Events</a></li>
+              <li><a class="dropdown-item" href="#">Birthday Parties</a></li>
+              <li><a class="dropdown-item" href="#">Stage Shows</a></li>
+            </ul>
+          </li>
+
+          <!-- Gallery dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Gallery</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="photo.html">Photo Gallery</a></li>
+              <li><a class="dropdown-item" href="video.html">Video Gallery</a></li>
+              <li><a class="dropdown-item" href="shorts.html">Shorts Gallery</a></li>
+              <li><a class="dropdown-item" href="#">Wedding Albums</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+
+        </ul>
       </div>
     </div>
-    <div class="dropdown">
-      <a href="#">Gallery</a>
-      <div class="dropdown-content">
-        <a href="photo.html">Photo Gallery</a>
-        <a href="video.html">Video Gallery</a>
-        <a href="shorts.html">Shorts Gallery</a>
-        <a href="#">Wedding Albums</a>
-      </div>
-    </div>
-    <a href="contact.html">Contact Us</a>
   </nav>
-</header>
 
+  <div style="height:90px"></div>
 
-    <div id="heading">
-        <div id="headings">
-            <span id="first">Kerala's #1 Exclusive Event Company</span>
-            <h1>Partner with Melodia <br>Event Management in Kerala</h1>
-        </div>
-        <a id="download" href="contact.html">Contact Us</a>
+  <!-- HERO SECTION -->
+  <section class="container text-center py-5" id="home">
+    <span class="text-warning fw-bold">Kerala's #1 Exclusive Event Company</span>
 
-        <div class="avatars">
-            <img src="https://www.maritus.in/wp-content/uploads/2019/11/wedding-planners-in-kochi1-e1681795814951.jpg" class="avatar">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLC06b_OY7mSQ9ITTime4LhKS__41D5JLKvg&s" class="avatar">
-            <img src="https://vishwaentertainers.com/wp-content/uploads/2020/04/Haldi-Events-Gouri-Pooja.jpg" class="avatar">
-        </div>
+    <h1 class="mt-3 fw-bold">Partner with Melodia <br>Event Management in Kerala</h1>
 
-        <div class="rating-text">
-            <div class="stars">★★★★★</div>
-            <div class="score">4.8/5 Rating</div>
-        </div>
+    <a id="download" href="contact.html">Contact Us</a>
+
+    <!-- Avatars -->
+    <div class="d-flex justify-content-center mt-4">
+      <img class="avatar" src="https://www.maritus.in/wp-content/uploads/2019/11/wedding-planners-in-kochi1-e1681795814951.jpg">
+      <img class="avatar" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLC06b_OY7mSQ9ITTime4LhKS__41D5JLKvg&s">
+      <img class="avatar" src="https://vishwaentertainers.com/wp-content/uploads/2020/04/Haldi-Events-Gouri-Pooja.jpg">
     </div>
-</section>
-    <div class="reviews">
-        <li id="one">15+ </li>
-        <li id="one">1.7k </li>
-        <li id="one">1.5k </li>
-        <li id="one">4.8 </li>
 
+    <div class="mt-2">
+      <div class="stars">★★★★★</div>
+      <div class="fw-semibold">4.8/5 Rating</div>
     </div>
-<div class="review-text">
-    <li id="two">Years Of experience</li>
-    <li id="two">events covered</li>
-       <div id="satisfy">
-            <li id="two" >satisfied clients</li>
+  </section>
+
+  <!-- REVIEWS SECTION -->
+  <section class="container text-center my-4">
+    <div class="row">
+      <div class="col-6 col-md-3">
+        <h2 class="fw-bold">15+</h2>
+        <p>Years of Experience</p>
       </div>
-    <li id="two">customer rating</li>
-</div>
-<div id="video1">
-<iframe id="onevideo" width="1140" height="641" src="https://www.youtube.com/embed/hTor-Ed8e50" title="Malayali Vietnamese Destination Wedding in Thrissur, Venue - KR Thekkedathu Mana | #1 Kerala Wedding" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
- referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
- </div>
 
- <div class="symbol">
-    <div class="image">
-    <img id="img1" height="350px" width="190px" src="./media/logo1-removebg-preview.png">
+      <div class="col-6 col-md-3">
+        <h2 class="fw-bold">1.7k</h2>
+        <p>Events Covered</p>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h2 class="fw-bold">1.5k</h2>
+        <p>Satisfied Clients</p>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h2 class="fw-bold">4.8</h2>
+        <p>Customer Rating</p>
+      </div>
     </div>
-    <span style="color:rgb(248, 211, 5);">ISO 9001:2015 CERTIFIED</span>
-    <h3> EVENT MANAGEMENT COMPANY IN KERALA</h3>
-    <div id="para">
-        <p>
-            Have you ever dreamed of planning the perfect event that will be remembered forever? Look no further than Melodia® Events, the top-notch event management company in Kerala,India,that has everything you need to make your occasion an unforgettable experience.We make everything from corporate event planning and personal celebrations to even small customized event packages absolutely memorable! Contact us today to
-            learn more about our services and how we can help you organize the top event management in Kerala.
-        </p>
-    </div>
- </div>
- 
+  </section>
+
+  <!-- VIDEO SECTION -->
+  <section class="container my-5">
+    <iframe id="onevideo"
+      src="https://www.youtube.com/embed/hTor-Ed8e50"
+      title="Wedding Video"
+      allowfullscreen>
+    </iframe>
+  </section>
+
+  <!-- COMPANY INFO -->
+  <section class="container text-center my-5 p-4 bg-white shadow-sm rounded">
+
+    <img id="img1" src="./media/logo1-removebg-preview.png" class="mb-3">
+
+    <h5 class="text-warning">ISO 9001:2015 CERTIFIED</h5>
+    <h3 class="fw-bold mt-2">EVENT MANAGEMENT COMPANY IN KERALA</h3>
+
+    <p class="mt-3">
+      Have you ever dreamed of planning the perfect event that will be remembered forever?
+      Look no further than Melodia® Events, the top-notch event management company in Kerala,
+      India, that has everything you need to make your occasion unforgettable. From corporate
+      events to personal celebrations, we ensure your special moments are memorable!
+    </p>
+
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
+
 </html>
